@@ -1,0 +1,6 @@
+{
+  "name": "RS Plastering",
+  "description": "Professional plastering and home improvement company based in Walsall and Brownhills, UK. High-quality skimming, boarding, rendering, and home renovations with reliable service and fair prices.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
